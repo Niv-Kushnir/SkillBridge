@@ -40,8 +40,8 @@
 - [x] Review generated files and folders.
 - [x] Understand package.json and package-lock.json.
 - [x] Understand main.tsx and App.tsx.
-- [ ] Configure Tailwind CSS.
-- [ ] Verify Tailwind CSS is working.
+- [x] Configure Tailwind CSS.
+- [x] Verify Tailwind CSS is working.
 
 ### 2. React Fundamentals
 
