@@ -46,11 +46,11 @@
 ### 2. React Fundamentals
 
 - [ ] Understand JSX and TSX.
-- [ ] Understand functional components.
+- [x] Understand functional components.
 - [ ] Understand Props and State.
 - [ ] Understand useState basics.
 - [ ] Understand useEffect basics.
-- [ ] Create an initial reusable component.
+- [x] Create an initial reusable component.
 - [ ] Understand conditional rendering.
 
 ### 3. Backend Integration
