@@ -37,9 +37,9 @@
 - [x] Initialize React with Vite and TypeScript.
 - [x] Install frontend dependencies.
 - [x] Verify the application using npm run dev.
-- [ ] Review generated files and folders.
-- [ ] Understand package.json and package-lock.json.
-- [ ] Understand main.tsx and App.tsx.
+- [x] Review generated files and folders.
+- [x] Understand package.json and package-lock.json.
+- [x] Understand main.tsx and App.tsx.
 - [ ] Configure Tailwind CSS.
 - [ ] Verify Tailwind CSS is working.
 
@@ -213,7 +213,7 @@ Niv is currently learning JavaScript, TypeScript and React.
 - No Git-related blockers.
 
 ## Next task
-Fetch GET /health from the React app and show the result (loading and error states). Explain CORS and choose between FastAPI CORSMiddleware and the Vite dev proxy. Then add Tailwind CSS.
+Configure and verify Tailwind CSS. Then React fundamentals, followed by fetching GET /health with CORS in FastAPI (loading and error states).
 
 ## Commands
 Backend (from backend/ with .venv active):
