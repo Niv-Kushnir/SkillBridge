@@ -1,10 +1,21 @@
+# SkillBridge - Development Progress
+## Current Checkpoint - Day 2 completed, Day 3 In Progress
+### Done
+- [x] Monorepo at C:\dev\SkillBridge (Windows 11, VS Code, PowerShell), Git branch main, GitHub remote (reported by Niv).
+- [x] backend/.venv with Python 3.15.2 and pip 26.2.2; FastAPI and Uvicorn installed; backend/requirements.txt (UTF-8). Check dependency compatibility before adding libraries.
+- [x] Shared documentation: CLAUDE.md, DECISIONS.md, ROADMAP.md, PROGRESS.md.
+- [x] FastAPI app in backend/app/main.py with GET /health; server run and response verified by Niv.
+- [x] Health route moved to backend/app/health.py (APIRouter + include_router).
+- [x] React 19 + TypeScript + Vite scaffold in frontend/; demo page replaced with a minimal App component.
+
+### Verification (December 28, 2026)
+- Importing app.main lists /health in the OpenAPI paths.
+- `npm run build` in frontend/ passed; `npm install` reported 0 vulnerabilities.
+- No automated backend tests yet.
+
 ## Day 3 - Frontend Foundation & Fullstack Integration
 
-<<<<<<< HEAD
 ### Learning Objectives
-=======
-## Current Checkpoint - Day 2 completed
->>>>>>> main
 
 - Understand Node.js, npm and Vite.
 - Understand the React and TypeScript project structure.
@@ -19,14 +30,13 @@
 - Understand environment variables.
 - Learn frontend error handling and loading states.
 
-<<<<<<< HEAD
 ### 1. Frontend Foundation
 
-- [ ] Verify Node.js and npm installation.
-- [ ] Create feature/frontend-foundation branch.
-- [ ] Initialize React with Vite and TypeScript.
-- [ ] Install frontend dependencies.
-- [ ] Verify the application using npm run dev.
+- [x] Verify Node.js and npm installation.
+- [x] Create feature/frontend-foundation branch.
+- [x] Initialize React with Vite and TypeScript.
+- [x] Install frontend dependencies.
+- [x] Verify the application using npm run dev.
 - [ ] Review generated files and folders.
 - [ ] Understand package.json and package-lock.json.
 - [ ] Understand main.tsx and App.tsx.
@@ -134,7 +144,9 @@ Niv is currently learning JavaScript, TypeScript and React.
 - Explain unfamiliar concepts before implementation.
 - Provide small practical examples.
 - Discuss meaningful architectural trade-offs.
-- Let Niv implement the code before providing full solutions.
+- Implement code in small, approved steps.
+- Explain each implementation line by line.
+- Ensure Niv understands the code before moving forward.
 - Review and test each completed task.
 - Do not introduce unnecessary libraries or abstractions.
 - Adjust the pace according to actual understanding.
@@ -154,19 +166,6 @@ Niv is currently learning JavaScript, TypeScript and React.
 - Blockers:
 - Remaining tasks:
 - Next starting point:
-=======
-### Done
-- [x] Monorepo at C:\dev\SkillBridge (Windows 11, VS Code, PowerShell), Git branch main, GitHub remote (reported by Niv).
-- [x] backend/.venv with Python 3.15.2 and pip 26.2.2; FastAPI and Uvicorn installed; backend/requirements.txt (UTF-8). Check dependency compatibility before adding libraries.
-- [x] Shared documentation: CLAUDE.md, DECISIONS.md, ROADMAP.md, PROGRESS.md.
-- [x] FastAPI app in backend/app/main.py with GET /health; server run and response verified by Niv.
-- [x] Health route moved to backend/app/health.py (APIRouter + include_router).
-- [x] React 19 + TypeScript + Vite scaffold in frontend/; demo page replaced with a minimal App component.
-
-### Verification (December 28, 2026)
-- Importing app.main lists /health in the OpenAPI paths.
-- `npm run build` in frontend/ passed; `npm install` reported 0 vulnerabilities.
-- No automated backend tests yet.
 
 ### Not done yet
 - Initial frontend -> backend request (GET /health) and CORS / dev proxy decision.
@@ -196,4 +195,4 @@ Frontend (from frontend/):
 npm run dev
 ```
 App: http://localhost:5173
->>>>>>> main
+
