@@ -38,7 +38,21 @@ Initial complete learning path: Task Management API. Additional reviewed paths: 
 
 Deadline: 2027-01-25 submission. Niv can continue afterwards. Available time: approximately 1.5–2.5 hours/day (target around 2 hours/day). Favor a working, understandable, presentable vertical slice over extra features. No claim that the full MVP can be completed within that time.
 
-## 4. Keep Project Documentation Synchronized
+## 4.At the beginning of each development day:
+
+1. Define the day's learning objectives.
+2. Break down the development work into specific tasks.
+3. Add a task checklist to docs/PROGRESS.md.
+4. Define clear completion criteria.
+5. Review the plan with Niv before implementation.
+
+During development, update the checklist as tasks
+are completed.
+
+Do not start the next development day without
+documenting its planned tasks first.
+
+## 5. Keep Project Documentation Synchronized
 The final English PDF specification (SkillBridge_Final_Specification.pdf) is the design baseline, if copied into docs/. Use it for detailed decisions and diagrams. If the PDF specification is unavailable, use the Markdown
 documentation in the docs/ directory as the project context.
 Ask Niv before resolving conflicting requirements. Exact field limits, schema payloads, cookie/CSRF settings, stable seed identifiers, indexes, deletion policy and ranking tie rules are open implementation details, not established facts.
