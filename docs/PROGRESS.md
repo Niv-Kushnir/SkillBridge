@@ -180,6 +180,38 @@ Niv is currently learning JavaScript, TypeScript and React.
 - The assistant writes the code and explains it line by line, and waits for Niv before moving on.
 - The assistant stages finished changes with `git add` and proposes a commit message. Commit, push and other Git operations need Niv's approval.
 
+### Git Recovery & Repository Maintenance - December 30, 2026
+
+- [x] Identified frontend commits accidentally created on main.
+- [x] Created a temporary backup branch.
+- [x] Merged local main into feature/frontend-foundation.
+- [x] Resolved merge conflicts in docs/PROGRESS.md.
+- [x] Restored local main to origin/main.
+- [x] Verified and removed the temporary stash.
+- [x] Removed the temporary backup branch.
+- [x] Created .gitattributes to standardize line endings.
+- [x] Verified LF line ending configuration.
+- [x] Pushed feature/frontend-foundation to GitHub.
+
+### Concepts Learned
+
+- Local vs remote branches.
+- Git branch pointers.
+- Git stash management.
+- Merge conflict resolution.
+- Safe branch recovery.
+- LF vs CRLF line endings.
+- Git attributes.
+
+### Current Repository State
+
+- Current branch: feature/frontend-foundation.
+- Main is synchronized with origin/main.
+- Backend foundation has been merged into main.
+- Frontend foundation is under development.
+- Temporary backups and stash have been removed.
+- No Git-related blockers.
+
 ## Next task
 Fetch GET /health from the React app and show the result (loading and error states). Explain CORS and choose between FastAPI CORSMiddleware and the Vite dev proxy. Then add Tailwind CSS.
 
