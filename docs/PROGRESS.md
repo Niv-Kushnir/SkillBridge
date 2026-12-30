@@ -48,7 +48,7 @@
 - [ ] Understand JSX and TSX.
 - [x] Understand functional components.
 - [ ] Understand Props and State.
-- [ ] Understand useState basics.
+- [x] Understand useState basics.
 - [ ] Understand useEffect basics.
 - [x] Create an initial reusable component.
 - [ ] Understand conditional rendering.
