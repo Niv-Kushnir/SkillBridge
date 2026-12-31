@@ -51,7 +51,7 @@
 - [x] Understand useState basics.
 - [x] Understand useEffect basics.
 - [x] Create an initial reusable component.
-- [ ] Understand conditional rendering.
+- [x] Understand conditional rendering.
 
 ### 3. Backend Integration
 
@@ -62,7 +62,7 @@
 - [x] Configure CORS in FastAPI.
 - [x] Send a GET request to /health.
 - [x] Process the JSON response.
-- [ ] Display the backend connection status.
+- [x] Display the backend connection status.
 - [x] Verify frontend-backend communication.
 
 ### 4. Frontend Architecture
@@ -78,13 +78,13 @@
 
 ### 5. Error Handling & User Experience
 
-- [ ] Implement a loading state.
-- [ ] Implement a successful connection state.
-- [ ] Implement a disconnected state.
-- [ ] Handle network errors.
+- [x] Implement a loading state.
+- [x] Implement a successful connection state.
+- [x] Implement a disconnected state.
+- [x] Handle network errors.
 - [ ] Handle unsuccessful HTTP responses.
 - [ ] Add a retry button.
-- [ ] Test behavior when the backend is unavailable.
+- [x] Test behavior when the backend is unavailable.
 - [ ] Verify recovery after restarting the backend.
 - [ ] Apply basic Tailwind CSS styling.
 
