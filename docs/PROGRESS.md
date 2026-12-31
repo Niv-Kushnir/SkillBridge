@@ -49,7 +49,7 @@
 - [x] Understand functional components.
 - [ ] Understand Props and State.
 - [x] Understand useState basics.
-- [ ] Understand useEffect basics.
+- [x] Understand useEffect basics.
 - [x] Create an initial reusable component.
 - [ ] Understand conditional rendering.
 
