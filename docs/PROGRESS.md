@@ -59,11 +59,11 @@
 - [ ] Learn Fetch API fundamentals.
 - [ ] Understand Promises and async/await.
 - [ ] Understand CORS and why it is required.
-- [ ] Configure CORS in FastAPI.
-- [ ] Send a GET request to /health.
-- [ ] Process the JSON response.
+- [x] Configure CORS in FastAPI.
+- [x] Send a GET request to /health.
+- [x] Process the JSON response.
 - [ ] Display the backend connection status.
-- [ ] Verify frontend-backend communication.
+- [x] Verify frontend-backend communication.
 
 ### 4. Frontend Architecture
 
