@@ -1,5 +1,5 @@
-import BackendStatus from './components/BackendStatus.tsx'
-import SkillBadge from './components/SkillBadge.tsx'
+import BackendStatus from './features/health/BackendStatus.tsx'
+import SkillBadge from './features/skills/SkillBadge.tsx'
 
 function App() {
   return (
