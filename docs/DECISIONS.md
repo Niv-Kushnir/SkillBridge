@@ -23,6 +23,10 @@ Changes to these decisions require discussion and approval.
 |Final runtime / CI	| Docker Compose, GitHub Actions (tests + quality checks + frontend build); no automatic deployment |
 |Version control | Git/GitHub, Conventional Commits, explicit staging and small meaningful commits |
 
+### Frontend-backend communication
+- CORS is handled by FastAPI CORSMiddleware with an explicit allowed origin (no Vite dev proxy). The origin is currently hardcoded.
+- The frontend API base URL comes from VITE_API_BASE_URL (frontend/.env, template in .env.example). It is public and must never hold secrets.
+
 Rationale: prioritize Python/backend depth, familiar workflow and separation of responsibilities while keeping a single deployable backend. SQLite simplifies initial development; PostgreSQL conversion still requires reviewing types, constraints, migrations and integration tests. Alembic changes the schema; it does not move existing data automatically. Docker comes after a working local application.
 
 ## 2. Architecture decisions
