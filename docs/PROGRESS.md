@@ -82,10 +82,10 @@
 - [x] Implement a successful connection state.
 - [x] Implement a disconnected state.
 - [x] Handle network errors.
-- [ ] Handle unsuccessful HTTP responses.
-- [ ] Add a retry button.
+- [x] Handle unsuccessful HTTP responses.
+- [x] Add a retry button.
 - [x] Test behavior when the backend is unavailable.
-- [ ] Verify recovery after restarting the backend.
+- [x] Verify recovery after restarting the backend.
 - [x] Apply basic Tailwind CSS styling.
 
 ### 6. Testing & Code Quality
@@ -119,7 +119,7 @@
 - [x] Frontend communicates with FastAPI.
 - [x] Backend connection status is displayed.
 - [x] Loading, success and error states work.
-- [ ] Retry functionality works.
+- [x] Retry functionality works.
 - [ ] API base URL is configurable.
 - [ ] Frontend folder structure is understandable.
 - [x] Frontend build and lint checks pass.
