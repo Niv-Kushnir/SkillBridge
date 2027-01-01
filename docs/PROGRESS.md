@@ -69,12 +69,12 @@
 
 - [x] Define the initial frontend folder structure.
 - [x] Understand feature-based architecture.
-- [ ] Separate reusable components from page logic.
+- [x] Separate reusable components from page logic.
 - [x] Create a shared API client.
 - [x] Define TypeScript types for API responses.
 - [x] Configure the API base URL using environment variables.
 - [x] Create a frontend .env.example file.
-- [ ] Verify separation of responsibilities.
+- [x] Verify separation of responsibilities.
 
 ### 5. Error Handling & User Experience
 
@@ -96,8 +96,8 @@
 - [x] Test loading and error states.
 - [x] Verify npm run build.
 - [x] Run frontend lint checks.
-- [ ] Review TypeScript types.
-- [ ] Review separation of responsibilities.
+- [x] Review TypeScript types.
+- [x] Review separation of responsibilities.
 - [x] Remove unnecessary generated code and assets.
 
 ### 7. Git & Documentation
@@ -121,7 +121,7 @@
 - [x] Loading, success and error states work.
 - [x] Retry functionality works.
 - [x] API base URL is configurable.
-- [ ] Frontend folder structure is understandable.
+- [x] Frontend folder structure is understandable.
 - [x] Frontend build and lint checks pass.
 - [ ] Changes are documented, committed and merged.
 
