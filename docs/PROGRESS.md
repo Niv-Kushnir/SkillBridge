@@ -108,7 +108,7 @@
 - [x] Create meaningful atomic commits.
 - [x] Update docs/PROGRESS.md.
 - [x] Update docs/DECISIONS.md if new decisions were approved.
-- [ ] Push the feature branch.
+- [x] Push the feature branch.
 - [ ] Create a Pull Request.
 - [ ] Review changes and merge into main.
 
@@ -164,8 +164,8 @@ Niv is currently learning JavaScript, TypeScript and React.
 - Current Git branch: feature/frontend-foundation.
 - Commits: see `git log origin/main..feature/frontend-foundation`.
 - Blockers: none.
-- Remaining tasks: push the branch, open a Pull Request, review and merge into main.
-- Next starting point: push and Pull Request, then Day 4 preparation on a new branch.
+- Remaining tasks: open a Pull Request, review and merge into main.
+- Next starting point: Pull Request and merge, then Day 4 preparation on a new branch.
 
 ### Known issues
 - Pylance reports `Import "app.health" could not be resolved` because the VS Code workspace root is above backend/. The import works at runtime. Possible fix (not applied): `python.analysis.extraPaths: ["./backend"]` in .vscode/settings.json.
@@ -199,14 +199,14 @@ Niv is currently learning JavaScript, TypeScript and React.
 
 ### Current Repository State
 
-- Current branch: feature/frontend-foundation, ahead of its remote (not pushed yet).
+- Current branch: feature/frontend-foundation, pushed to GitHub.
 - Backend foundation has been merged into main.
 - Frontend foundation is complete and awaiting review and merge.
 - Tailwind CSS is configured; React Router is not installed.
 - No database or business modules yet.
 
 ## Next task
-Push feature/frontend-foundation, open a Pull Request, review and merge. Then start Day 4 preparation (SQLAlchemy and Alembic) on a new branch, after defining its task checklist.
+Open a Pull Request for feature/frontend-foundation, review and merge. Then start Day 4 preparation (SQLAlchemy and Alembic) on a new branch, after defining its task checklist.
 
 ## Commands
 Backend (from backend/ with .venv active):
