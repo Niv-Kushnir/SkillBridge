@@ -45,9 +45,9 @@
 
 ### 2. React Fundamentals
 
-- [ ] Understand JSX and TSX.
+- [x] Understand JSX and TSX.
 - [x] Understand functional components.
-- [ ] Understand Props and State.
+- [x] Understand Props and State.
 - [x] Understand useState basics.
 - [x] Understand useEffect basics.
 - [x] Create an initial reusable component.
@@ -55,10 +55,10 @@
 
 ### 3. Backend Integration
 
-- [ ] Understand HTTP requests and responses.
-- [ ] Learn Fetch API fundamentals.
-- [ ] Understand Promises and async/await.
-- [ ] Understand CORS and why it is required.
+- [x] Understand HTTP requests and responses.
+- [x] Learn Fetch API fundamentals.
+- [x] Understand Promises and async/await.
+- [x] Understand CORS and why it is required.
 - [x] Configure CORS in FastAPI.
 - [x] Send a GET request to /health.
 - [x] Process the JSON response.
