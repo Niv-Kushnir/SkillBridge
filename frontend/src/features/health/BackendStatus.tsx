@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { getHealth } from './api.ts'
 
 type ConnectionStatus = 'loading' | 'connected' | 'disconnected'
 
@@ -9,11 +10,7 @@ function BackendStatus() {
   useEffect(() => {
     async function checkHealth() {
       try {
-        const response = await fetch('http://127.0.0.1:8000/health')
-
-        if (!response.ok) {
-          throw new Error(`Health check failed: ${response.status}`)
-        }
+        await getHealth()
 
         setStatus('connected')
       } catch (error) {
