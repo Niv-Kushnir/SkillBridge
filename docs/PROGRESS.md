@@ -70,8 +70,8 @@
 - [x] Define the initial frontend folder structure.
 - [x] Understand feature-based architecture.
 - [ ] Separate reusable components from page logic.
-- [ ] Create a shared API client.
-- [ ] Define TypeScript types for API responses.
+- [x] Create a shared API client.
+- [x] Define TypeScript types for API responses.
 - [ ] Configure the API base URL using environment variables.
 - [ ] Create a frontend .env.example file.
 - [ ] Verify separation of responsibilities.
