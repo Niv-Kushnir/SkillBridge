@@ -67,8 +67,8 @@
 
 ### 4. Frontend Architecture
 
-- [ ] Define the initial frontend folder structure.
-- [ ] Understand feature-based architecture.
+- [x] Define the initial frontend folder structure.
+- [x] Understand feature-based architecture.
 - [ ] Separate reusable components from page logic.
 - [ ] Create a shared API client.
 - [ ] Define TypeScript types for API responses.
