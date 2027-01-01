@@ -72,8 +72,8 @@
 - [ ] Separate reusable components from page logic.
 - [x] Create a shared API client.
 - [x] Define TypeScript types for API responses.
-- [ ] Configure the API base URL using environment variables.
-- [ ] Create a frontend .env.example file.
+- [x] Configure the API base URL using environment variables.
+- [x] Create a frontend .env.example file.
 - [ ] Verify separation of responsibilities.
 
 ### 5. Error Handling & User Experience
@@ -120,7 +120,7 @@
 - [x] Backend connection status is displayed.
 - [x] Loading, success and error states work.
 - [x] Retry functionality works.
-- [ ] API base URL is configurable.
+- [x] API base URL is configurable.
 - [ ] Frontend folder structure is understandable.
 - [x] Frontend build and lint checks pass.
 - [ ] Changes are documented, committed and merged.
