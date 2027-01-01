@@ -86,26 +86,26 @@
 - [ ] Add a retry button.
 - [x] Test behavior when the backend is unavailable.
 - [ ] Verify recovery after restarting the backend.
-- [ ] Apply basic Tailwind CSS styling.
+- [x] Apply basic Tailwind CSS styling.
 
 ### 6. Testing & Code Quality
 
-- [ ] Verify frontend development server.
-- [ ] Verify backend server.
-- [ ] Test successful frontend-backend communication.
-- [ ] Test loading and error states.
-- [ ] Verify npm run build.
-- [ ] Run frontend lint checks.
+- [x] Verify frontend development server.
+- [x] Verify backend server.
+- [x] Test successful frontend-backend communication.
+- [x] Test loading and error states.
+- [x] Verify npm run build.
+- [x] Run frontend lint checks.
 - [ ] Review TypeScript types.
 - [ ] Review separation of responsibilities.
-- [ ] Remove unnecessary generated code and assets.
+- [x] Remove unnecessary generated code and assets.
 
 ### 7. Git & Documentation
 
-- [ ] Review git status.
-- [ ] Verify that node_modules and .env are ignored.
-- [ ] Verify that package-lock.json is tracked.
-- [ ] Create meaningful atomic commits.
+- [x] Review git status.
+- [x] Verify that node_modules and .env are ignored.
+- [x] Verify that package-lock.json is tracked.
+- [x] Create meaningful atomic commits.
 - [ ] Update docs/PROGRESS.md.
 - [ ] Update docs/DECISIONS.md if new decisions were approved.
 - [ ] Push the feature branch.
@@ -114,15 +114,15 @@
 
 ### Definition of Done
 
-- [ ] React application runs successfully.
-- [ ] Tailwind CSS works correctly.
-- [ ] Frontend communicates with FastAPI.
-- [ ] Backend connection status is displayed.
-- [ ] Loading, success and error states work.
+- [x] React application runs successfully.
+- [x] Tailwind CSS works correctly.
+- [x] Frontend communicates with FastAPI.
+- [x] Backend connection status is displayed.
+- [x] Loading, success and error states work.
 - [ ] Retry functionality works.
 - [ ] API base URL is configurable.
 - [ ] Frontend folder structure is understandable.
-- [ ] Frontend build and lint checks pass.
+- [x] Frontend build and lint checks pass.
 - [ ] Changes are documented, committed and merged.
 
 ### Optional Preparation for Day 4
