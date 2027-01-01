@@ -106,8 +106,8 @@
 - [x] Verify that node_modules and .env are ignored.
 - [x] Verify that package-lock.json is tracked.
 - [x] Create meaningful atomic commits.
-- [ ] Update docs/PROGRESS.md.
-- [ ] Update docs/DECISIONS.md if new decisions were approved.
+- [x] Update docs/PROGRESS.md.
+- [x] Update docs/DECISIONS.md if new decisions were approved.
 - [ ] Push the feature branch.
 - [ ] Create a Pull Request.
 - [ ] Review changes and merge into main.
@@ -155,23 +155,17 @@ Niv is currently learning JavaScript, TypeScript and React.
 
 ### Session Summary
 
-- Date:
-- Time invested:
-- Completed tasks:
-- Concepts learned:
-- Technical decisions:
-- Tests performed:
-- Current Git branch:
-- Commits:
-- Blockers:
-- Remaining tasks:
-- Next starting point:
-
-### Not done yet
-- Initial frontend -> backend request (GET /health) and CORS / dev proxy decision.
-- Tailwind CSS and React Router are not installed.
-- Settings/configuration: deferred until there is a value to configure.
-- No database or business modules.
+- Date: December 30, 2026 - January 1, 2027.
+- Time invested: not recorded.
+- Completed tasks: sections 1-6 of the Day 3 checklist (Tailwind CSS, React basics, health check UI with retry, feature folders, API client, env configuration).
+- Concepts learned: components, props, state, useState, useEffect, StrictMode, Fetch, Promises, async/await, CORS, feature-based folders, public frontend env variables.
+- Technical decisions: CORSMiddleware instead of a Vite proxy; VITE_API_BASE_URL (see DECISIONS.md).
+- Tests performed: `npm run build` and `npm run lint` pass; manual checks by Niv of connected, disconnected, HTTP 404, retry and recovery. No automated tests yet.
+- Current Git branch: feature/frontend-foundation.
+- Commits: see `git log origin/main..feature/frontend-foundation`.
+- Blockers: none.
+- Remaining tasks: push the branch, open a Pull Request, review and merge into main.
+- Next starting point: push and Pull Request, then Day 4 preparation on a new branch.
 
 ### Known issues
 - Pylance reports `Import "app.health" could not be resolved` because the VS Code workspace root is above backend/. The import works at runtime. Possible fix (not applied): `python.analysis.extraPaths: ["./backend"]` in .vscode/settings.json.
@@ -205,15 +199,14 @@ Niv is currently learning JavaScript, TypeScript and React.
 
 ### Current Repository State
 
-- Current branch: feature/frontend-foundation.
-- Main is synchronized with origin/main.
+- Current branch: feature/frontend-foundation, ahead of its remote (not pushed yet).
 - Backend foundation has been merged into main.
-- Frontend foundation is under development.
-- Temporary backups and stash have been removed.
-- No Git-related blockers.
+- Frontend foundation is complete and awaiting review and merge.
+- Tailwind CSS is configured; React Router is not installed.
+- No database or business modules yet.
 
 ## Next task
-Configure and verify Tailwind CSS. Then React fundamentals, followed by fetching GET /health with CORS in FastAPI (loading and error states).
+Push feature/frontend-foundation, open a Pull Request, review and merge. Then start Day 4 preparation (SQLAlchemy and Alembic) on a new branch, after defining its task checklist.
 
 ## Commands
 Backend (from backend/ with .venv active):
